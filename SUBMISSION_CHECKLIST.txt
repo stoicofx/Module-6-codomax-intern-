@@ -1,0 +1,21 @@
+MODULE 06 – CODOMAX SUBMISSION CHECKLIST
+
+Required fields shown:
+1. GitHub Repository Link
+2. Learning Notes Link (Google Docs or Notion)
+
+Suggested completion:
+- Create a public GitHub repository named aws-devops-cicd-module6.
+- Upload all files/folders from this package.
+- Enable GitHub Pages using GitHub Actions in repository Settings → Pages.
+- Push a commit to main and verify the workflow succeeds in Actions.
+- Open LEARNING_NOTES.md and copy it into Google Docs or Notion; share as Anyone with the link – Viewer.
+- Publish LINKEDIN_POST.txt after replacing placeholders and tagging Codomax Digital Solutions if you want to share the work publicly.
+
+Before submission:
+- Paste the real GitHub repository URL.
+- Paste the real Google Docs/Notion learning notes URL.
+- Do not paste placeholder URLs.
+- This module's visible submission form asks for repository and learning-notes links. LinkedIn Post is listed as a deliverable on the dashboard; publish it if the portal requests it separately or as part of the module requirements.
+
+Note: The GitHub Pages workflow is a GitHub-hosted demonstration, not an AWS deployment. Do not claim that AWS resources were deployed unless you configure and verify them in your AWS account.
